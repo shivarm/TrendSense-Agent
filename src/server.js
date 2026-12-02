@@ -1,7 +1,7 @@
 import express from "express";
 import cors from "cors";
-import path from "path";
-import { fileURLToPath } from "url";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { ENV } from "./config/env.js";
 import { scrapeGithubTrending } from "./services/githubTrending.service.js";
 import { analyzeTrendingWithGemini } from "./services/aiService.service.js";
